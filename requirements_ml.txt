@@ -1,0 +1,14 @@
+# Core bot dependencies (already installed)
+python-binance
+python-dotenv
+fastapi
+uvicorn
+httpx
+pydantic
+
+# ── ML / Data collection dependencies ──────────────────────────
+# Install with: pip install -r requirements_ml.txt
+lightgbm>=4.0.0
+scikit-learn>=1.3.0
+pandas>=2.0.0
+numpy>=1.24.0

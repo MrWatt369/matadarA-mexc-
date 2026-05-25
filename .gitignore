@@ -1,0 +1,13 @@
+# Environments
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Databases & local state
+*.db
+history_*.json
+portfolio_history_*.json
+positions_*.json
+ml_model.pkl
